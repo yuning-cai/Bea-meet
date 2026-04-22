@@ -42,7 +42,7 @@ class FaceLandmarkerDetector:
         # 遍历每一张检测到的人脸（这里我们限制了 num_faces=1，所以通常只有一个）
         for face_landmarks in face_landmarks_list:
             # --- 绘制部分 ---
-            # MediaPipe 提供了三种主要的连接方式：
+            # MediaPipe 提供了三种主要的连接方式
 
             # 1. 绘制全脸网格 (Tesselation) - 密密麻麻的三角形网格
             mp.tasks.vision.drawing_utils.draw_landmarks(
